@@ -14,7 +14,7 @@ axum = "0.8.9"
 chrono = { version = "0.4.45", default-features = false, features = ["serde", "clock", "std"] }
 clap = { version = "4.6.7", features = ["derive", "env"] }
 clickhouse = { version = "0.13.3", default-features = false, features = ["chrono", "uuid"] }
-deadpool-postgres = "0.14.2"
+deadpool-postgres = "0.15.0"
 futures-util = "0.3.34"
 groundstation-backend = { workspace = true }
 groundstation-schema = { workspace = true }
